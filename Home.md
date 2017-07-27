@@ -7,4 +7,4 @@ Le coeur du système consiste en la mise en relation de trois classes:
 * **attribute**
 * **scene**
 
-Une scène contient un ensemble d’entités qui elles-même contiennent un ensemble d’attributs. Pour fonctionner convenablement, ces classes-là empruntent des variables et fonctions de l’espace de nom shmupgine qui contient par exemple le chronomètre, la fenêtre du jeu, ainsi que des fonctions d’initialisation.
+Une *scène* contient un ensemble d’*entités* qui elles-même contiennent un ensemble d’*attributs*. Pour fonctionner convenablement, ces classes-là empruntent des variables et fonctions de l’espace de nom *shmupgine* qui contient par exemple le chronomètre, la fenêtre du jeu, ainsi que des fonctions d’initialisation.
