@@ -3,15 +3,15 @@
 ## Moteur
 - [Presentation](https://github.com/7pri2/shmupgine/wiki/engine_presentation)
 - Classes
-  - entity
-  - attribute
+  - [entity](https://github.com/7pri2/shmupgine/wiki/class_entity)
+  - [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)
     - physics
     - graphicrenderer
     - [destructor](https://github.com/7pri2/shmupgine/wiki/class_destructor)
     - controls
     - spawner
     - script
-  - scene
+  - [scene](https://github.com/7pri2/shmupgine/wiki/class_scene)
 - [Constantes](https://github.com/7pri2/shmupgine/wiki/constantes)
 ## UI
 - [Presentation](https://github.com/7pri2/shmupgine/wiki/ui_presentation)
