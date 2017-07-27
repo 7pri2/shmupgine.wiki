@@ -12,6 +12,6 @@
     - spawner
     - script
   - scene
-- Constantes
+- [Constantes](https://github.com/7pri2/shmupgine/wiki/constantes)
 ## UI
 - [Presentation](https://github.com/7pri2/shmupgine/wiki/ui_presentation)
