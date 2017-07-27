@@ -1,5 +1,4 @@
-# Shmupgine
-![Shmupgine-logo](https://github.com/7pri2/shmupgine/blob/develop/doc/path4265.png)
+![# Shmupgine-logo](https://github.com/7pri2/shmupgine/blob/develop/doc/path4265.png)
 ## Presentation
 Shmupgine est un moteur de jeux et une bibliotheque basée sur SFML, conçue pour créer des jeux de type «Shoot’em’up ». Cependant, avec de l’imagination, il est tout à fait possible d’en faire quelque-chose d’autre. 
 
