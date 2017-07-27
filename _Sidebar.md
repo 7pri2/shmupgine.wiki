@@ -2,6 +2,13 @@
 - [Presentation](https://github.com/7pri2/shmupgine/wiki)
 ## Moteur
 - Classes
-  - Entity
-  - Attribute
+  - entity
+  - attribute
+    - physics
+    - graphicrenderer
+    - destructor
+    - controls
+    - spawner
+    - script
+  - scene
 ## UI
