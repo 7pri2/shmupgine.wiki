@@ -35,9 +35,9 @@ Flag | Fonction
 ### Methodes
 Methode | Fonction
 -|-
-`void	add_collision_entity(entity* en);`|Ajoute l'entite `en` a la liste de collisions d'entites du **destructor**
-`void	add_collision_group(std::string group);`|Ajoute l'entite `en` a la liste de collisions de groupes du **destructor**
-`bool	is_out_of_bounds();`|Renvoie `true` si l'*entite parente* est en dehors des limites de la fenetre
-`bool	collides(entity* en);`|Renvoie `true` si l'*entite parente* entre en collision avec l'entite `en`
-`bool	collides_something();`|Renvoie `true` si l'*entite parente* entre en collision avec une quelconque entite dans l'une de ses listes de collisions
-`void 	destroy();`|Commande la destruction de l'*entite parente*
+`void	add_collision_entity(entity* en)`|Ajoute l'entite `en` a la liste de collisions d'entites du **destructor**
+`void	add_collision_group(std::string group)`|Ajoute l'entite `en` a la liste de collisions de groupes du **destructor**
+`bool	is_out_of_bounds()`|Renvoie `true` si l'*entite parente* est en dehors des limites de la fenetre
+`bool	collides(entity* en)`|Renvoie `true` si l'*entite parente* entre en collision avec l'entite `en`
+`bool	collides_something()`|Renvoie `true` si l'*entite parente* entre en collision avec une quelconque entite dans l'une de ses listes de collisions
+`void 	destroy()`|Commande la destruction de l'*entite parente*
