@@ -1,5 +1,5 @@
-Cette classe herite de la classe [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)
 # Destructor
+Cette classe herite de la classe [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)
 ## Introduction
 L'attribut **destructor** est un attribut qui permet de gerer
 - Les **collisions** entre entites
