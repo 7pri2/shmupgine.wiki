@@ -1,8 +1,5 @@
 # Gmanager
-
-## Introduction
-
-## Guide
+> _Cet espace de nom va devenir un singleton_
 
 ## Documentation
 Type|Variable|Fonction
