@@ -1,11 +1,14 @@
 # Destructor
-- _Cette classe herite de la classe [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)_
+> _Cette classe herite de la classe [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)_
+> _Cette classe a besoin de la classe [graphicrenderer](https://github.com/7pri2/shmupgine/wiki/attr_graphicrenderer) pour au moins une fonctionnalite_
 ## Introduction
 L'attribut **destructor** est un attribut qui permet de gerer
 - Les **collisions** entre entites
 - La **destruction** des entites
 
 L'attribut permet de detruire l'*entite parente* lorsqu'elle rencontre une autre entitee si elle est presente dans sa liste de collision d'entites ou si cette entite fait partie d'un groupe d'entites present dans la liste de collision de groupes.
+
+> Les collisions avec les entites ne peuvent fonctionner que si l'*entite parente* possede egalsement l'attribut [graphicrenderer](https://github.com/7pri2/shmupgine/wiki/attr_graphicrenderer).
 
 ## L'attribut
 ### Collisions
