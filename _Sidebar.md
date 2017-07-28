@@ -7,7 +7,7 @@
   - [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)
     - physics
     - graphicrenderer
-    - [destructor](https://github.com/7pri2/shmupgine/wiki/class_destructor)
+    - [destructor](https://github.com/7pri2/shmupgine/wiki/attr_destructor)
     - controls
     - spawner
     - script
