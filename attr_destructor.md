@@ -13,8 +13,6 @@ L'attribut permet de detruire l'*entite parente* lorsqu'elle rencontre une autre
 ## L'attribut
 ### Collisions
 
-> Les collisions avec les entites ne peuvent fonctionner que si l'*entite parente* possede egalsement l'attribut [graphicrenderer](https://github.com/7pri2/shmupgine/wiki/attr_graphicrenderer).
-
 L'attribut **destructor** permet de detecter des collisions, par le biais de deux listes
 - La liste de collision d'entites
 - La liste de collision de [groupes](https://github.com/7pri2/shmupgine/wiki/groupes)
@@ -22,6 +20,8 @@ L'attribut **destructor** permet de detecter des collisions, par le biais de deu
 La liste des collisions d'entites est une liste de pointeurs vers d'autres entites; au contact de l'une d'entre elles, l'*entite parente* du **destructor** va etre detruite. Elle est pratique pour une balle des ennemis du joueur par exemple, ou tout groupe d'entite qui ne croit pas.
 
 La liste de collisions de groupes quant a elle est tres utile lorsque la liste d'entites contre laquelle on veut que l'*entite parente* se detruise croit, car elle tire les avantages des groupes en ne referencant que les groupes, leur permettant d'etre croissants de leur cote.
+
+> Les collisions avec les entites ne peuvent fonctionner que si l'*entite parente* possede egalsement l'attribut [graphicrenderer](https://github.com/7pri2/shmupgine/wiki/attr_graphicrenderer).
 
 ### Hors des limites
 **Destructor** permet aussi de detecter si l'*entite parente* sort de l'espace visible, par le biais du flag `f_when_out_of_bounds`. Lorsqu'il est active, l'*entite parente* sera automatiquement detruite lorsque l'origine de sa boite de collision sortira des limites de la fenetre.
