@@ -9,7 +9,7 @@
     - [graphicrenderer](https://github.com/7pri2/shmupgine/wiki/attr_graphicrenderer)
     - [destructor](https://github.com/7pri2/shmupgine/wiki/attr_destructor)
     - [controls](https://github.com/7pri2/shmupgine/wiki/attr_control)
-    - spawner
+    - [spawner](https://github.com/7pri2/shmupgine/wiki/attr_spawner)
     - script
   - [scene](https://github.com/7pri2/shmupgine/wiki/class_scene)
 - [Constantes](https://github.com/7pri2/shmupgine/wiki/constantes)
