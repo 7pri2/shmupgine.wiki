@@ -5,7 +5,7 @@
 - Classes
   - [entity](https://github.com/7pri2/shmupgine/wiki/class_entity)
   - [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)
-    - physics
+    - [physics](https://github.com/7pri2/shmupgine/wiki/attr_physics)
     - [graphicrenderer](https://github.com/7pri2/shmupgine/wiki/attr_graphicrenderer)
     - [destructor](https://github.com/7pri2/shmupgine/wiki/attr_destructor)
     - controls
