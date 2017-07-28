@@ -8,7 +8,7 @@
     - [physics](https://github.com/7pri2/shmupgine/wiki/attr_physics)
     - [graphicrenderer](https://github.com/7pri2/shmupgine/wiki/attr_graphicrenderer)
     - [destructor](https://github.com/7pri2/shmupgine/wiki/attr_destructor)
-    - controls
+    - [controls](https://github.com/7pri2/shmupgine/wiki/attr_control)
     - spawner
     - script
   - [scene](https://github.com/7pri2/shmupgine/wiki/class_scene)
