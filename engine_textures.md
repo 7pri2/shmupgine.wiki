@@ -8,10 +8,10 @@ Il faut utiliser la fonction `gmanager::new_texture` qui prend comme parametres,
 
 Type | Nom | Fonction
 -----|-----|-----------
-`std::string`|name|Cle associee a la texture
-`std::string`|path|Chemin menant a la texture sur le disque
-`int`|width|Largeur de la texture (peut etre inferieure a la largeur reelle de la texture)
-`int`|height|Hauteur de la texture (peut etre inferieure a la hauteur reelle de la texture)
+`std::string`|`name`|Cle associee a la texture
+`std::string`|`path`|Chemin menant a la texture sur le disque
+`int`|`width`|Largeur de la texture (peut etre inferieure a la largeur reelle de la texture)
+`int`|`height`|Hauteur de la texture (peut etre inferieure a la hauteur reelle de la texture)
 
 Cette fonctions doivent etre appelee autant de fois que necessaire pour garnir votre pool de ressource, apres initialisation du moteur, avant de creer les entites dans la mesure du possible.
 
