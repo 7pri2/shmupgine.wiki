@@ -5,7 +5,7 @@
 Type|Variable|Fonction
 -|-|-
 `sf::Texture*`|`tex_bullet`|Texture de base des objets de type [bullet](https://github.com/7pri2/shmupgine/wiki/en_bullet)
-`std::map<std::string, sf::Texture*>`|textures|Liste de des textures (cf [Textures](https://github.com/7pri2/shmupgine/wiki/engine_textures)) du projet
+`std::map<std::string, sf::Texture*>`|`textures`|Liste de des textures (cf [Textures](https://github.com/7pri2/shmupgine/wiki/engine_textures)) du projet
 
 Type|Nom|Fonction
 -|-|-
