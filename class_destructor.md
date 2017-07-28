@@ -1,3 +1,4 @@
+Cette classe herite de la classe [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)
 # Destructor
 ## Introduction
 L'attribut **destructor** est un attribut qui permet de gerer
