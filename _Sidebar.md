@@ -10,7 +10,7 @@
     - [destructor](https://github.com/7pri2/shmupgine/wiki/attr_destructor)
     - [controls](https://github.com/7pri2/shmupgine/wiki/attr_control)
     - [spawner](https://github.com/7pri2/shmupgine/wiki/attr_spawner)
-    - script
+    - [script](https://github.com/7pri2/shmupgine/wiki/attr_script)
   - [scene](https://github.com/7pri2/shmupgine/wiki/class_scene)
 - [Constantes](https://github.com/7pri2/shmupgine/wiki/constantes)
 - [Groupes](https://github.com/7pri2/shmupgine/wiki/engine_groupes)
