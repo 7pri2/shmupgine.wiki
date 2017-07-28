@@ -11,4 +11,4 @@ Pour utiliser le **graphicrenderer**, il faut - pour l'instant - attribuer au sp
 ### Membres
 membre|fonction
 -|-
-sf::Sprite sprite|Le sprite contenant les information du rendu graphique de l'*entite parente*
+`sf::Sprite sprite`|Le sprite contenant les information du rendu graphique de l'*entite parente*
