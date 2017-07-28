@@ -59,6 +59,65 @@ Dans cet exemple, nous allons creer une entite qui sera le heros du jeu, control
 }
 
 ### Creer un attribut
-Pour creer votre propre attribut, vous devez faire heriter votre classe de la classe `attribute`. Il faut aussi un constructeur prennant en parametre l'*entite parente* de l'attribut; pour une classe `foo`, le constructeur est `foo(entity* parent);`
+Pour creer votre propre attribut, vous devez faire heriter votre classe de la classe `attribute`. Il faut aussi un constructeur prennant en parametre l'*entite parente* de l'attribut; pour une classe `foo`, le constructeur est `foo(entity* parent);`.
+
+Il faut ensuite creer deux methodes virtuelles primordiales:
+- run
+- make_copy
+
+##### run
+`run` est la methode principale d'un attribut, pourtant elle est privee; en effet, son utilisation est reservee a la classe `entity` qui est amie avec la classe `attribute`. Elle contient en effet tout le code de l'attribut, son comportement. Elle est de type `void` et ne prend aucun parametre.
+
+##### make_copy
+`make_copy` est la seconde methode importante, en effet elle sert a creer une copie de l'attribut associee a un parent passe en parametre. Cette methode sert en fait a la copie d'entite pour l'attribut `spawner`. Cette fonction renvoit un pointeur vers l'attribut et prend comme parametre un pointer vers une `entity`.
+
+#### Exemple
+
+Pour un attribut `foo`:
+
+##### foo.h
+
+	#ifndef __FOO_H__
+	#define __FOO_H__	
+
+	#include "attribute.h"
+
+	class foo : public attribute {
+	public:
+		foo(entity* parent);
+		~foo();
+
+	private:
+		virtual void 		run();
+		virtual	foo*		make_copy(entity* newparent);
+	};
+
+	#endif
+
+##### foo.cpp
+
+	#include "controls.h"
+	#include "entity.h"
+
+	foo::foo(entity* parent) : attribute(parent) {
+		/* initialisation des membres */
+	}
+
+	foo::~foo() {
+
+	}
+
+	void foo::run() {
+		/* Programmation de votre attribut */
+	}
+
+	foo* controls::make_copy(entity* newparent) {
+		foo* ptr = new foo(*this);
+		ptr->parent = newparent;
+		return ptr;
+	}
 
 ## Documentation
+Interrupteur|Fonction
+-|-
+`enabled`|Si active, l'attribut sera execute a chaque frame, sinon, il sera ignore
