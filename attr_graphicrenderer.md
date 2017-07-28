@@ -7,7 +7,7 @@
 La classe **graphicrenderer** est l'attribut de plus simple et elementaire du moteur; en effet, ca n'est qu'un _wrapper_ de la classe `sf::Sprite` de la bibliotheque [SFML](https://www.sfml-dev.org/index-fr.php) sur laquelle se base Shmupgine.
 
 ## Guide
-Pour utiliser le **graphicrenderer**, il faut - pour l'instant - attribuer au sprite une `texture` (`sf::Texture`).
+Pour utiliser le **graphicrenderer**, il faut - pour l'instant - attribuer au sprite une `texture` (`sf::Texture`) avec la methode `setTexture(sf::Texture&)` de la classe `sf::Sprite`.
 
 ## Documentation
 ### Membres
