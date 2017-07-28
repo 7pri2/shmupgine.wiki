@@ -12,4 +12,4 @@ On controle la vitesse de l'*entite parente* avec le membre `move_speed` de l'at
 ## Documentation
 Membre|Fonction
 -|-
-`float	move_speed;`|Contient
+`float	move_speed;`|Contient la vitesse de deplacement de l'*entite parente*
