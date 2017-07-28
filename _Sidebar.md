@@ -13,7 +13,7 @@
     - script
   - [scene](https://github.com/7pri2/shmupgine/wiki/class_scene)
 - [Constantes](https://github.com/7pri2/shmupgine/wiki/constantes)
-- [Groupes](https://github.com/7pri2/shmupgine/wiki/groupes)
+- [Groupes](https://github.com/7pri2/shmupgine/wiki/engine_groupes)
 - [Textures](https://github.com/7pri2/shmupgine/wiki/engine_textures)
 ## UI
 - [Presentation](https://github.com/7pri2/shmupgine/wiki/ui_presentation)
