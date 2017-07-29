@@ -1,5 +1,5 @@
 # Textures
-- _Cette partie du moteur est liee a l'espace de noms [gmanager]()_
+- _Cette partie du moteur est liee au singleton [gmanager](https://github.com/7pri2/shmupgine/wiki/engine_gmanager)_
 ## Introduction
 La gestion des textures est integree a l'espace de noms _gmanager_; il s'agit d'une `std::map` de `sf::Texture` associees a des cles de type `std::string`. De la sorte, on attribue un nom a chaque texture que l'on charge, puis on distribue cette texture a l'envi en utilisant ce nom.
 
