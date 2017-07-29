@@ -15,6 +15,6 @@ Par exemple, si on suppose que la texture de nom *bullet* a ete prealablement cr
 
 ## Documentation
 ### Membres
-membre|fonction
+Methode|Fonction
 -|-
-`sf::Sprite sprite`|Le sprite contenant les information du rendu graphique de l'*entite parente*
+`void set_texture(std::string texture_name)`|Permet d'attribuer a l'*entite parente* l'apparence associee au nom `texture_name`
