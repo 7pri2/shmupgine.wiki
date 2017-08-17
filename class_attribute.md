@@ -96,7 +96,7 @@ Pour un attribut `foo`:
 
 ##### foo.cpp
 
-	#include "controls.h"
+	#include "foo.h"
 	#include "entity.h"
 
 	foo::foo(entity* parent) : attribute(parent) {
