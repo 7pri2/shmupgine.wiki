@@ -1,4 +1,4 @@
-# Entity
+# Entity ![Version finale](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version%20finale.png)
 ## Introduction
 Les entites sont un des composants de base du moteur: les entites sont une des deux seules choses a etre jouees dans une scene (avec les scripts).
 
