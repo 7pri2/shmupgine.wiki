@@ -30,7 +30,7 @@ Pour creer une entite personnalisee, il faut la faire heriter de la classe ``ent
 
 L'utilite de creer une entite personnalisee est d'economiser du travail par la suite, en fait lorsque l'on cree une entite personnalisee, on ne fait qu'allouer des attributs dans ses constructeurs, ce qui fait que declarer cette entite par la suite sera plus rapide car on n'aura pas a la parametrer, ou tres peu
 
-#### Exemple
+#### Demonstration
 ##### foo.h
 
 	#ifndef __FOO_H__
