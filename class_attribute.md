@@ -1,6 +1,4 @@
-![Version : 0.0.3](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version0.0.3.png)
-
-# Attribute
+# Attribute ![Version : 0.0.3](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version0.0.3.png)
 ## Introduction
 Un **attribut** est un element que l'on ajoute a une [entite](https://github.com/7pri2/shmupgine/wiki/class_entity). Il en existe un certain nombre, ils remplissent tous un role particulier, et certains ont meme des fonctions dependantes d'autres attributs.
 
