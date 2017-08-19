@@ -1,4 +1,4 @@
-# Script
+# Script ![Version depassee](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version%20depassee.png)
 > _Cette classe herite de la classe [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)_
 
 ## Introduction
