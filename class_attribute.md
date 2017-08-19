@@ -1,5 +1,4 @@
-# Attribute ![Version : 0.0.3](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version0.0.3.png)
-## Introduction
+# Attribute ![Version finale](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version%20finale.png)
 Un **attribut** est un element que l'on ajoute a une [entite](https://github.com/7pri2/shmupgine/wiki/class_entity). Il en existe un certain nombre, ils remplissent tous un role particulier, et certains ont meme des fonctions dependantes d'autres attributs.
 
 Par exemple, une entite ne prend sens que par les attributs qu'elle possede, sans attribut, elle a seulement une position, mais ni deplacement, ni apparence, ni collision, etc... Par la meme, la meme entite, a laquelle on ajoute l'attribut [controls](https://github.com/7pri2/shmupgine/wiki/attr_control) devient en pratique le heros de la scene, car le joueur pourra controler cette entite.
