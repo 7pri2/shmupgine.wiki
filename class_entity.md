@@ -52,3 +52,17 @@ L'utilite de creer une entite personnalisee est d'economiser du travail par la s
 	#endif
 
 ##### foo.cpp
+
+	#include "foo.h"
+
+	foo::foo() : entity() {
+		/* allocation et specification des attributs */
+	}
+
+	foo::foo(scene* parent) : entity(parent), foo() {}
+	foo::foo(scene* parent, sf::Vector2f initial_position) : entity(parent, initial_position), foo() {}
+	foo::foo(scene* parent, float ix, float iy) : entity(parent, sf::Vector2f(ix, iy)), foo() {}
+	foo::foo(sf::Vector2f initial_position) : entity(initial_position), foo() {}
+	foo::foo(float ix, float iy) : entity(sf::Vector2f(ix, iy)), foo() {}
+	foo::~foo() {}
+
