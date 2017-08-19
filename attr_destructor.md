@@ -1,4 +1,4 @@
-# Destructor
+# Destructor ![Version : 0.0.3](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version0.0.3.png)
 > _Cette classe herite de la classe [attribute](https://github.com/7pri2/shmupgine/wiki/class_attribute)_
 
 > _Cette classe a besoin de la classe [graphicrenderer](https://github.com/7pri2/shmupgine/wiki/attr_graphicrenderer) pour au moins une fonctionnalite_
