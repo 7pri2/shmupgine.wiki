@@ -34,3 +34,11 @@
 3. **Proprietes de la texture**
 
 * a. **Bouton d'ouverture de texture**: permet de selectionner parmi ses fichiers une image qui servira de texture
+
+### Apercu des panneaux
+![Zones2](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/UI/zones_fin.png)
+1. **Liste des entites** avec une entite selectionnee
+2. **Panneau d'attributs** avec les attributs attaches a l'entite *entity1*
+
+* a. **Attribut [``controls``](https://github.com/7pri2/shmupgine/wiki/attr_controls)** qui permet de controler l'entite *entity1* au clavier
+* b. **Attribut [``graphicrenderer``](https://github.com/7pri2/shmupgine/wiki/attr_graphicrenderer)** qui permet a l'entite *entity1* d'avoir une apparence
