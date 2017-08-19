@@ -1,4 +1,4 @@
-# Textures
+# Textures ![Version finale](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version%20finale.png)
 - _Cette partie du moteur est liee au singleton [gmanager](https://github.com/7pri2/shmupgine/wiki/engine_gmanager)_
 ## Introduction
 La gestion des textures est integree au singleton _gmanager_; il s'agit d'associer un nom de texture (`std::string`) a une variable de texture (`sf::Texture`). De la sorte, on attribue un nom a chaque texture que l'on charge, puis on distribue cette texture a l'envie en utilisant ce nom.
