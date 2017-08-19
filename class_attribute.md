@@ -1,3 +1,5 @@
+![Version : 0.0.3](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version0.0.3.png)
+
 # Attribute
 ## Introduction
 Un **attribut** est un element que l'on ajoute a une [entite](https://github.com/7pri2/shmupgine/wiki/class_entity). Il en existe un certain nombre, ils remplissent tous un role particulier, et certains ont meme des fonctions dependantes d'autres attributs.
@@ -71,7 +73,7 @@ Il faut ensuite creer deux methodes virtuelles primordiales:
 ##### make_copy
 `make_copy` est la seconde methode importante, en effet elle sert a creer une copie de l'attribut associee a un parent passe en parametre. Cette methode sert en fait a la copie d'entite pour l'attribut `spawner`. Cette fonction renvoit un pointeur vers l'attribut et prend comme parametre un pointer vers une `entity`.
 
-#### Exemple
+#### Demonstration
 
 Pour un attribut `foo`:
 
@@ -89,7 +91,7 @@ Pour un attribut `foo`:
 
 	private:
 		virtual void 		run();
-		virtual	foo*		make_copy(entity* newparent);
+		virtual foo*		make_copy(entity* newparent);
 	};
 
 	#endif
