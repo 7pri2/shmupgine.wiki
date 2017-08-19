@@ -1,4 +1,4 @@
-# Gmanager
+# Gmanager ![Version finale](https://github.com/7pri2/shmupgine/blob/develop/doc/wiki/version%20finale.png)
 
 ## Documentation
 Type|Nom|Fonction
